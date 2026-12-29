@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Dutta | Financial Crime &amp; Risk Advisory</title>
+  <meta name="description" content="Rahul Dutta — Financial Crime &amp; Risk Advisory professional. Investigations, Controls &amp; Technology-Enabled Transformation. Creator of Folio, Rationale, and Vantage AI." />
+  <style>
+    :root {
+      --midnight-navy: #101B30;
+      --deep-navy: #101F34;
+      --blue-slate: #17263D;
+      --champagne-gold: #BA9D65;
+      --soft-gold: #D0B683;
+      --warm-ivory: #F5F2EA;
+      --paper-white: #FFFDF9;
+      --charcoal: #27323F;
+      --slate: #C4CDD8;
+      --muted: #65707C;
+      --border-light: rgba(16, 31, 52, 0.12);
+      --border-gold: rgba(186, 157, 101, 0.45);
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: "Aptos", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--warm-ivory);
+      color: var(--charcoal);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Navigation */
+    header.site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(16, 27, 48, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(208, 182, 131, 0.22);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .nav-brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nav-brand-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.14em;
+      color: var(--paper-white);
+    }
+
+    .nav-brand-sub {
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--soft-gold);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--slate);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--soft-gold);
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: var(--midnight-navy);
+      color: var(--paper-white);
+      padding: 88px 0 96px;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .eyebrow {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--soft-gold);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 4.5vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+      color: var(--paper-white);
+      margin-bottom: 14px;
+    }
+
+    .hero-discipline {
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--slate);
+      margin-bottom: 18px;
+    }
+
+    .hero-signature {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--soft-gold);
+      padding-left: 16px;
+      border-left: 2px solid var(--champagne-gold);
+      margin-bottom: 28px;
+    }
+
+    .hero-lead {
+      font-size: 1.05rem;
+      color: var(--slate);
+      max-width: 600px;
+      margin-bottom: 36px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-gold {
+      background-color: var(--champagne-gold);
+      color: var(--midnight-navy);
+      border: 1px solid var(--champagne-gold);
+    }
+
+    .btn-gold:hover {
+      background-color: var(--soft-gold);
+      border-color: var(--soft-gold);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: var(--paper-white);
+      border: 1px solid rgba(208, 182, 131, 0.55);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--soft-gold);
+      color: var(--soft-gold);
+    }
+
+    .btn-navy {
+      background-color: var(--deep-navy);
+      color: var(--paper-white);
+      border: 1px solid var(--deep-navy);
+    }
+
+    .btn-navy:hover {
+      background-color: var(--blue-slate);
+    }
+
+    .btn-outline-dark {
+      background-color: transparent;
+      color: var(--deep-navy);
+      border: 1px solid var(--border-gold);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: rgba(186, 157, 101, 0.12);
+    }
+
+    /* Hero Right Panel */
+    .disciplines-panel {
+      background-color: var(--blue-slate);
+      border-left: 2px solid var(--champagne-gold);
+      padding: 32px 28px;
+    }
+
+    .panel-title {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--soft-gold);
+      margin-bottom: 6px;
+    }
+
+    .panel-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--slate);
+      margin-bottom: 24px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(196, 205, 216, 0.18);
+    }
+
+    .discipline-item {
+      margin-bottom: 22px;
+    }
+
+    .discipline-item:last-of-type {
+      margin-bottom: 24px;
+    }
+
+    .discipline-num {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--soft-gold);
+      margin-bottom: 4px;
+    }
+
+    .discipline-name {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--paper-white);
+      margin-bottom: 4px;
+    }
+
+    .discipline-desc {
+      font-size: 0.88rem;
+      color: var(--slate);
+      line-height: 1.55;
+    }
+
+    .panel-motto {
+      padding-top: 16px;
+      border-top: 1px solid rgba(208, 182, 131, 0.35);
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.92rem;
+      color: var(--soft-gold);
+    }
+
+    /* Sections */
+    section.editorial-section {
+      padding: 84px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    section.editorial-section.surface-white {
+      background-color: var(--paper-white);
+    }
+
+    section.editorial-section.surface-navy {
+      background-color: var(--midnight-navy);
+      color: var(--paper-white);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .section-header {
+      margin-bottom: 48px;
+    }
+
+    .section-kicker {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--champagne-gold);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      font-weight: 700;
+      color: var(--deep-navy);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .surface-navy .section-title {
+      color: var(--paper-white);
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .surface-navy .section-subtitle {
+      color: var(--slate);
+    }
+
+    .gold-rule {
+      width: 56px;
+      height: 2px;
+      background-color: var(--champagne-gold);
+      margin-top: 18px;
+    }
+
+    /* About / Principles */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .about-copy p {
+      margin-bottom: 18px;
+      font-size: 1rem;
+      color: var(--charcoal);
+    }
+
+    .principles-box {
+      background-color: var(--paper-white);
+      border: 1px solid var(--border-light);
+      border-top: 2px solid var(--champagne-gold);
+      padding: 28px;
+    }
+
+    .principle-row {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .principle-row:first-child {
+      padding-top: 0;
+    }
+
+    .principle-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .principle-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--deep-navy);
+      margin-bottom: 4px;
+    }
+
+    .principle-text {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Experience / Run of Play */
+    .run-of-play {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 52px;
+    }
+
+    .chapter-card {
+      background-color: var(--warm-ivory);
+      border-top: 2px solid var(--champagne-gold);
+      padding: 24px 20px;
+    }
+
+    .chapter-num {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--champagne-gold);
+      margin-bottom: 8px;
+    }
+
+    .chapter-title {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--deep-navy);
+      margin-bottom: 8px;
+      letter-spacing: 0.04em;
+    }
+
+    .chapter-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .timeline-list {
+      display: grid;
+      gap: 24px;
+    }
+
+    .role-card {
+      background-color: var(--warm-ivory);
+      border: 1px solid var(--border-light);
+      padding: 28px 32px;
+    }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .role-org {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--deep-navy);
+    }
+
+    .role-dates {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--champagne-gold);
+    }
+
+    .role-title {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .role-points {
+      padding-left: 18px;
+      font-size: 0.94rem;
+      color: var(--charcoal);
+    }
+
+    .role-points li {
+      margin-bottom: 8px;
+    }
+
+    /* Impact File Case Studies */
+    .impact-stack {
+      display: grid;
+      gap: 28px;
+    }
+
+    .impact-card {
+      background-color: var(--paper-white);
+      border: 1px solid var(--border-light);
+      padding: 32px;
+    }
+
+    .impact-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-light);
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .impact-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--deep-navy);
+    }
+
+    .impact-card-title span {
+      color: var(--champagne-gold);
+      margin-right: 10px;
+    }
+
+    .impact-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .cio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .cio-col {
+      padding-left: 16px;
+      border-left: 1px solid var(--border-gold);
+    }
+
+    .cio-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--champagne-gold);
+      margin-bottom: 8px;
+    }
+
+    .cio-text {
+      font-size: 0.92rem;
+      color: var(--charcoal);
+      line-height: 1.6;
+    }
+
+    /* Selected Work — The Casework Collection */
+    .collection-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .tab-btn {
+      padding: 12px 22px;
+      background-color: var(--blue-slate);
+      color: var(--slate);
+      border: 1px solid rgba(208, 182, 131, 0.25);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active,
+    .tab-btn:hover {
+      background-color: var(--champagne-gold);
+      color: var(--midnight-navy);
+      border-color: var(--champagne-gold);
+    }
+
+    .tool-panel {
+      display: none;
+      background-color: var(--blue-slate);
+      border: 1px solid rgba(208, 182, 131, 0.3);
+      padding: 36px;
+    }
+
+    .tool-panel.active {
+      display: block;
+    }
+
+    .tool-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(196, 205, 216, 0.18);
+    }
+
+    .tool-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--soft-gold);
+      margin-bottom: 6px;
+    }
+
+    .tool-name {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--paper-white);
+      margin-bottom: 8px;
+    }
+
+    .tool-summary {
+      font-size: 0.96rem;
+      color: var(--slate);
+      max-width: 680px;
+    }
+
+    .tool-downloads {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tool-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .tool-box {
+      background-color: rgba(16, 27, 48, 0.65);
+      border: 1px solid rgba(196, 205, 216, 0.14);
+      padding: 24px;
+    }
+
+    .tool-box h4 {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--soft-gold);
+      margin-bottom: 14px;
+    }
+
+    .tool-list {
+      list-style: none;
+      font-size: 0.9rem;
+      color: var(--slate);
+    }
+
+    .tool-list li {
+      margin-bottom: 10px;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .tool-list li::before {
+      content: "•";
+      color: var(--champagne-gold);
+      position: absolute;
+      left: 0;
+    }
+
+    .tool-list strong {
+      color: var(--paper-white);
+    }
+
+    .governance-note {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(196, 205, 216, 0.16);
+      font-size: 0.82rem;
+      color: var(--slate);
+      font-style: italic;
+    }
+
+    /* Contact & Footer */
+    .contact-card {
+      background-color: var(--paper-white);
+      border: 1px solid var(--border-light);
+      border-top: 2px solid var(--champagne-gold);
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 28px;
+    }
+
+    .contact-info h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--deep-navy);
+      margin-bottom: 8px;
+    }
+
+    .contact-info p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 560px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    footer.site-footer {
+      background-color: var(--midnight-navy);
+      color: var(--slate);
+      padding: 32px 0;
+      font-size: 0.82rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-motto {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--soft-gold);
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .cio-grid,
+      .tool-grid {
+        grid-template-columns: 1fr;
+      }
+      .run-of-play {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .run-of-play {
+        grid-template-columns: 1fr;
+      }
+      .tool-panel,
+      .impact-card,
+      .role-card,
+      .contact-card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="nav-brand-name">RAHUL DUTTA</span>
+        <span class="nav-brand-sub">Financial Crime &amp; Risk Advisory</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#selected-work">Selected Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Investigations &bull; Controls &bull; Transformation</div>
+          <h1>RAHUL DUTTA</h1>
+          <div class="hero-discipline">Financial Crime &amp; Risk Advisory</div>
+          <div class="hero-signature">The Financial Crime Playmaker</div>
+          <p class="hero-lead">
+            A financial crime and risk advisory professional connecting frontline banking,
+            AML investigations, quality and controls diagnostics, and practical,
+            human-governed technology.
+          </p>
+          <div class="hero-actions">
+            <a href="#selected-work" class="btn btn-gold">Explore The Casework Collection</a>
+            <a href="assets/Rahul_Dutta_Impact_File.pdf" class="btn btn-outline-light" target="_blank" rel="noopener">View Impact File (PDF)</a>
+            <a href="assets/Rahul_Dutta_CV.pdf" class="btn btn-outline-light" target="_blank" rel="noopener">Download CV (PDF)</a>
+          </div>
+        </div>
+
+        <aside class="disciplines-panel" aria-label="The Three Disciplines">
+          <div class="panel-title">The Three Disciplines</div>
+          <div class="panel-sub">Domain-Led / Advisory-Minded</div>
+
+          <div class="discipline-item">
+            <div class="discipline-num">01</div>
+            <div class="discipline-name">Investigations &amp; Controls</div>
+            <div class="discipline-desc">
+              Transaction monitoring, investigative rationale, SAR preparation, and quality-led control diagnostics.
+            </div>
+          </div>
+
+          <div class="discipline-item">
+            <div class="discipline-num">02</div>
+            <div class="discipline-name">Process Transformation</div>
+            <div class="discipline-desc">
+              Operational problem-solving, workflow standardization, and evidence-based process improvement.
+            </div>
+          </div>
+
+          <div class="discipline-item">
+            <div class="discipline-num">03</div>
+            <div class="discipline-name">AI-Enabled Operations</div>
+            <div class="discipline-desc">
+              Analyst-led narrative automation and preventive quality workflows, with human accountability retained.
+            </div>
+          </div>
+
+          <div class="panel-motto">
+            Sound judgment. Structured thinking. Thoughtful execution.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="editorial-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">01 / About</div>
+          <h2 class="section-title">Independent judgment. Practical improvement. Human-governed technology.</h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              Effective financial crime controls start with understanding how banking actually works on the ground.
+              My background spans commercial lending, relationship banking, and Big 4 financial crime consulting
+              across US and UAE engagements.
+            </p>
+            <p>
+              Rather than treating investigative quality and operational throughput as opposing forces, my work focuses
+              on diagnosing where workflow friction, fragmented inputs, and inconsistent narrative standards slow teams down—and
+              building clean, deterministic and AI-assisted systems that remove repetitive drafting overhead while keeping
+              100% of investigative judgment with the analyst.
+            </p>
+          </div>
+
+          <div class="principles-box">
+            <div class="principle-row">
+              <div class="principle-label">Industry Before Tools</div>
+              <div class="principle-text">Financial crime is the profession; consulting is the working style; AI and automation are supporting capabilities.</div>
+            </div>
+            <div class="principle-row">
+              <div class="principle-label">Human Judgment First</div>
+              <div class="principle-text">Technology simplifies the writing, never the investigation. Regulatory decisions and dispositions remain strictly human-owned.</div>
+            </div>
+            <div class="principle-row">
+              <div class="principle-label">Authority Without Noise</div>
+              <div class="principle-text">Evidence-led diagnostics, clean-room synthetic demonstrations, and strict respect for institutional confidentiality.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="editorial-section surface-white">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">02 / Experience</div>
+          <h2 class="section-title">The Run of Play</h2>
+          <p class="section-subtitle">
+            A continuous financial-services career—moving from frontline credit and relationship banking into AML investigations, controls diagnostics, and operational transformation.
+          </p>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="run-of-play">
+          <div class="chapter-card">
+            <div class="chapter-num">01</div>
+            <div class="chapter-title">LENDING</div>
+            <div class="chapter-desc">Commercial awareness, borrower credit context, and DSA network management.</div>
+          </div>
+          <div class="chapter-card">
+            <div class="chapter-num">02</div>
+            <div class="chapter-title">RELATIONSHIP BANKING</div>
+            <div class="chapter-desc">MSME &amp; HNI client servicing, KYC onboarding, and approval workflow streamlining.</div>
+          </div>
+          <div class="chapter-card">
+            <div class="chapter-num">03</div>
+            <div class="chapter-title">FINANCIAL CRIME</div>
+            <div class="chapter-desc">US &amp; UAE AML investigations, transaction monitoring, L1/L2 disposition, and SAR drafting.</div>
+          </div>
+          <div class="chapter-card">
+            <div class="chapter-num">04</div>
+            <div class="chapter-title">TRANSFORMATION</div>
+            <div class="chapter-desc">Root-cause QC diagnostics, workflow standardization, and human-in-the-loop automation.</div>
+          </div>
+        </div>
+
+        <div class="timeline-list">
+          <article class="role-card">
+            <div class="role-header">
+              <div class="role-org">EY Global Delivery Services</div>
+              <div class="role-dates">Jan 2025 – Present</div>
+            </div>
+            <div class="role-title">Financial Crime Risk Consulting &bull; US Financial Services &amp; UAE Banking Engagements</div>
+            <ul class="role-points">
+              <li>Conducted L1/L2 AML investigations and SAR drafting across US fintech and UAE banking engagements.</li>
+              <li>Initiated cross-workstream QA and controls diagnostics to isolate research bottlenecks and calibrate review standards for operational leadership.</li>
+              <li>Designed and maintained structured narrative workflows and human-in-the-loop Copilot prototypes to improve consistency and reduce repetitive drafting effort.</li>
+              <li>Developed customer-profiling frameworks and onboarding materials supporting analyst cohorts.</li>
+            </ul>
+          </article>
+
+          <article class="role-card">
+            <div class="role-header">
+              <div class="role-org">Kotak Mahindra Bank</div>
+              <div class="role-dates">Mar 2024 – Oct 2024</div>
+            </div>
+            <div class="role-title">Deputy Manager — Relationship Management</div>
+            <ul class="role-points">
+              <li>Managed onboarding, KYC documentation, and relationship servicing for MSME and HNI banking portfolios.</li>
+              <li>Streamlined internal servicing and approval workflows to improve turnaround consistency and client experience.</li>
+            </ul>
+          </article>
+
+          <article class="role-card">
+            <div class="role-header">
+              <div class="role-org">Poonawalla Fincorp</div>
+              <div class="role-dates">Mar 2023 – Mar 2024</div>
+            </div>
+            <div class="role-title">Senior Executive — Relationship Management</div>
+            <ul class="role-points">
+              <li>Managed a pan-India DSA partner network, evaluating borrower creditworthiness and structuring loan files for credit approval.</li>
+              <li>Coordinated national-level credit escalations while maintaining seamless client and partner execution.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section id="impact" class="editorial-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">03 / The Impact File</div>
+          <h2 class="section-title">Diagnose. Design. Enable.</h2>
+          <p class="section-subtitle">
+            Selected capability briefs structured around Challenge, Intervention, and Outcome. All descriptions are employer-independent and anonymized by design.
+          </p>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="impact-stack">
+          <article class="impact-card">
+            <div class="impact-card-head">
+              <h3 class="impact-card-title"><span>01</span>Quality &amp; Controls Diagnostics</h3>
+              <span class="impact-tag">Diagnose</span>
+            </div>
+            <div class="cio-grid">
+              <div class="cio-col">
+                <div class="cio-label">Challenge</div>
+                <p class="cio-text">Quality outcomes and escalation patterns can drift when research effort, system constraints, and decision standards are conflated.</p>
+              </div>
+              <div class="cio-col">
+                <div class="cio-label">Intervention</div>
+                <p class="cio-text">Reviewed recurring case patterns, isolated research bottlenecks, and differentiated process friction from judgment issues; proposed risk-based QC calibration.</p>
+              </div>
+              <div class="cio-col">
+                <div class="cio-label">Outcome</div>
+                <p class="cio-text">Delivered evidence-led findings and practical control-improvement recommendations to operational leadership.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="impact-card">
+            <div class="impact-card-head">
+              <h3 class="impact-card-title"><span>02</span>Narrative Workflow Transformation</h3>
+              <span class="impact-tag">Design</span>
+            </div>
+            <div class="cio-grid">
+              <div class="cio-col">
+                <div class="cio-label">Challenge</div>
+                <p class="cio-text">Repeatable investigation and regulatory narratives absorb analyst capacity and make consistency harder to sustain across teams.</p>
+              </div>
+              <div class="cio-col">
+                <div class="cio-label">Intervention</div>
+                <p class="cio-text">Designed, built, and maintained structured Excel VBA / Copilot-assisted narrative workflows informed by frontline investigation requirements.</p>
+              </div>
+              <div class="cio-col">
+                <div class="cio-label">Outcome</div>
+                <p class="cio-text">Locally adopted by peers; focused testing indicated measurable drafting-time savings and more consistent narrative assembly.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="impact-card">
+            <div class="impact-card-head">
+              <h3 class="impact-card-title"><span>03</span>Human-Governed AI Assistance</h3>
+              <span class="impact-tag">Enable</span>
+            </div>
+            <div class="cio-grid">
+              <div class="cio-col">
+                <div class="cio-label">Challenge</div>
+                <p class="cio-text">Incomplete inputs and late-stage narrative rework create preventable quality friction in financial crime casework.</p>
+              </div>
+              <div class="cio-col">
+                <div class="cio-label">Intervention</div>
+                <p class="cio-text">Prototyped a Copilot-based workflow for pre-flight input checks, structured drafting, refinement, and QC-directed rework with human decisions retained.</p>
+              </div>
+              <div class="cio-col">
+                <div class="cio-label">Outcome</div>
+                <p class="cio-text">A functional, individually tested beta demonstrating workflow fit and strict governance boundaries; not an enterprise deployment.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work: The Casework Collection -->
+    <section id="selected-work" class="editorial-section surface-navy">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">04 / Selected Work</div>
+          <h2 class="section-title">The Casework Collection</h2>
+          <p class="section-subtitle">
+            Independent, clean-room financial crime utilities built from first principles using 100% synthetic data and original assets—designed to separate deterministic bookends from human-governed AI drafting.
+          </p>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="collection-tabs" role="tablist" aria-label="Casework Collection Tools">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="folio">01 / Folio (SAR &amp; Non-SAR)</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="rationale">02 / Rationale (L1 &amp; L2)</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="vantage">03 / Vantage AI (Architecture)</button>
+        </div>
+
+        <!-- Folio Panel -->
+        <div id="tab-folio" class="tool-panel active" role="tabpanel">
+          <div class="tool-top">
+            <div>
+              <div class="tool-eyebrow">Regulatory Reporting Automated Narrative Suite</div>
+              <h3 class="tool-name">FOLIO — SAR &amp; Non-SAR Narrative Builder</h3>
+              <p class="tool-summary">
+                A structured Excel-to-Word reporting engine that builds complete Initial SAR, Continuing Activity SAR, and defensive Non-SAR Determination narratives with automated compliance bookends and built-in QC verification.
+              </p>
+            </div>
+            <div class="tool-downloads">
+              <a href="assets/Folio_One-Pager.pdf" class="btn btn-gold" target="_blank" rel="noopener">View One-Pager (PDF)</a>
+              <a href="assets/Folio_Narrative_Builder_SAR.xlsm" class="btn btn-outline-light" download>Download Workbook (.xlsm)</a>
+            </div>
+          </div>
+
+          <div class="tool-grid">
+            <div class="tool-box">
+              <h4>Core Architecture</h4>
+              <ul class="tool-list">
+                <li><strong>Track-Aware Architecture:</strong> Generates 3-chunk SAR packets (Filing Header, UAR/Prior SAR link, Scope, Split Flows, SOF, UOF, Context/Rules, CSV note) or strips filing boilerplate for clean single-flow Non-SAR Determinations.</li>
+                <li><strong>Click-to-Toggle Matrices:</strong> Double-click to mark triggered SAR typologies (SAR-01..24) and cross-border jurisdictions (separating Wires from ATM/Card with live Country | Risk Tier readouts).</li>
+                <li><strong>Protected Bookends &amp; Hard Gates:</strong> Allows pasting custom Vantage Core body text while preserving official headers/closings; blocks blank exports and auto-bolds unresolved [placeholders] in Word.</li>
+              </ul>
+            </div>
+            <div class="tool-box">
+              <h4>4-Step Analyst Workflow</h4>
+              <ul class="tool-list">
+                <li><strong>1. Reset:</strong> Clear prior case data, auto-stamp today's Date of Determination, and refresh all counters.</li>
+                <li><strong>2. Input &amp; Select:</strong> Complete core case details, expand up to 10 Accounts and 10 Prior SAR/UAR slots, and double-click applicable rules and corridors.</li>
+                <li><strong>3. Assemble:</strong> Validate mandatory fields, assemble the full draft into Preview_Export, and inspect the QC tracker.</li>
+                <li><strong>4. Review &amp; Export:</strong> Resolve any remaining [placeholders] and export a timestamped .docx filing packet.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="governance-note">
+            Clean-room public demonstration built with synthetic rules and original code. Corporate laptops may block macro (.xlsm) downloads—use the One-Pager PDF above for instant browser inspection.
+          </div>
+        </div>
+
+        <!-- Rationale Panel -->
+        <div id="tab-rationale" class="tool-panel" role="tabpanel">
+          <div class="tool-top">
+            <div>
+              <div class="tool-eyebrow">Financial Crime Operations Automated Narrative Suite</div>
+              <h3 class="tool-name">RATIONALE — L1 &amp; L2 Investigation Builder</h3>
+              <p class="tool-summary">
+                An automated Excel-to-Word narrative engine that converts structured alert data, rule selections, and cross-border corridors into consistent, audit-ready Level 1 and Level 2 closure or escalation rationales in minutes.
+              </p>
+            </div>
+            <div class="tool-downloads">
+              <a href="assets/Rationale_One-Pager.pdf" class="btn btn-gold" target="_blank" rel="noopener">View One-Pager (PDF)</a>
+              <a href="assets/Rationale_Narrative_Builder_L2.xlsm" class="btn btn-outline-light" download>Download Workbook (.xlsm)</a>
+            </div>
+          </div>
+
+          <div class="tool-grid">
+            <div class="tool-box">
+              <h4>Core Architecture</h4>
+              <ul class="tool-list">
+                <li><strong>Full 4-Track Skeletons:</strong> Calibrates tone, density, and sign-off wording across L1 Closure, L1 Escalation, L2 Closure, and L2 Escalation.</li>
+                <li><strong>Click-to-Toggle Matrices:</strong> Syncs triggered TM-01..24 rules and rail-separated cross-border jurisdictions (Wires vs. ATM/Card) directly into the Control Panel.</li>
+                <li><strong>Dynamic Slots &amp; Body Override:</strong> Supports up to 10 Accounts and 10 Prior History references; optionally accepts custom Vantage Core body text while locking Intro, Adverse Media, and Conclusion bookends.</li>
+              </ul>
+            </div>
+            <div class="tool-box">
+              <h4>4-Step Analyst Workflow</h4>
+              <ul class="tool-list">
+                <li><strong>1. Reset:</strong> Clear prior case data, restore defaults, and refresh live Active: X/10 slot counters.</li>
+                <li><strong>2. Input &amp; Select:</strong> Enter core facts, expand Account or Prior History slots, and double-click triggered rules and jurisdictions.</li>
+                <li><strong>3. Assemble:</strong> Validate required fields, generate the single-flow draft in Preview_Export, and check the QC summary.</li>
+                <li><strong>4. Review &amp; Export:</strong> Complete any flagged [placeholders] and export a clean, timestamped .docx rationale.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="governance-note">
+            Clean-room public demonstration built with synthetic rules and original code. Corporate laptops may block macro (.xlsm) downloads—use the One-Pager PDF above for instant browser inspection.
+          </div>
+        </div>
+
+        <!-- Vantage Panel -->
+        <div id="tab-vantage" class="tool-panel" role="tabpanel">
+          <div class="tool-top">
+            <div>
+              <div class="tool-eyebrow">Two-Agent Narrative Intelligence &amp; QA Calibration System</div>
+              <h3 class="tool-name">VANTAGE AI — Core &amp; Coach Architecture</h3>
+              <p class="tool-summary">
+                An analyst-controlled, human-in-the-loop AI governance architecture designed to simplify investigative writing and distill institutional QA trends—without automating regulatory decisions or inventing facts.
+              </p>
+            </div>
+            <div class="tool-downloads">
+              <a href="assets/Vantage_AI_One-Pager.pdf" class="btn btn-gold" target="_blank" rel="noopener">View One-Pager (PDF)</a>
+            </div>
+          </div>
+
+          <div class="tool-grid">
+            <div class="tool-box">
+              <h4>Two-Agent Separation of Duties</h4>
+              <ul class="tool-list">
+                <li><strong>Agent 1 — Vantage Core (Narrative Engine):</strong> Executes REVIEW (pre-flight intake diagnostic), GENERATE &amp; REFINE (6-step deduplication), TRANSFORM (bidirectional L1 &harr; L2 &harr; SAR prototype), FLIP (surgical 7-step QC rework), and MRM-safe RESET.</li>
+                <li><strong>Agent 2 — Vantage Coach (QA Intelligence):</strong> Runs DISTILL PATCH (strips 100% of PII/case data from failed QC scorecards into generic guardrails) and TREND AUDIT (tracks recurring weak spots via a dated Policy Evolution Log).</li>
+                <li><strong>Human Change Control:</strong> Coach never silently overwrites Core; every guardrail requires explicit human review before deployment.</li>
+              </ul>
+            </div>
+            <div class="tool-box">
+              <h4>Hard MRM &amp; Governance Boundaries</h4>
+              <ul class="tool-list">
+                <li><strong>Strict Body-Only:</strong> Never generates case intros, adverse media statements, or final closure/escalation/filing conclusions—those remain locked to Folio, Rationale, and the analyst.</li>
+                <li><strong>Closed-World Evidence:</strong> Operates from a 5-field minimum viable intake floor in Amount-Optional mode; prohibited from fabricating figures, dates, or ownership links.</li>
+                <li><strong>Honest Isolation Standard:</strong> Explicitly distinguishes Soft Logical RESET (chat builders) from Hard Stateless Isolation (single-shot workflow/API runs).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="governance-note">
+            Public architecture documentation operates strictly on 100% synthetic data. Production deployment requires an enterprise zero-retention tenant with RBAC and audit logging.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="editorial-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">05 / Contact</div>
+          <h2 class="section-title">Connect</h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-info">
+            <h3>Open to Risk Advisory &amp; Compliance Transformation Conversations</h3>
+            <p>
+              Based in India and open to relocation for Financial Crime Risk Advisory, AML/SAR Operations,
+              and Compliance Transformation roles.
+            </p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:rahulmba162@gmail.com" class="btn btn-navy">rahulmba162@gmail.com</a>
+            <a href="https://linkedin.com/in/rahul-dutta-4a6ab7193" class="btn btn-outline-dark" target="_blank" rel="noopener">LinkedIn Profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>RAHUL DUTTA &bull; Financial Crime &amp; Risk Advisory</div>
+      <div class="footer-motto">Sound judgment. Structured thinking. Thoughtful execution.</div>
+      <div>rahulmba162@gmail.com &bull; linkedin.com/in/rahul-dutta-4a6ab7193</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.tab-btn');
+      var panels = document.querySelectorAll('.tool-panel');
+
+      tabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-tab');
+
+          tabs.forEach(function (t) {
+            t.classList.remove('active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          panels.forEach(function (p) {
+            p.classList.remove('active');
+          });
+
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          var activePanel = document.getElementById('tab-' + target);
+          if (activePanel) {
+            activePanel.classList.add('active');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
